@@ -1,0 +1,108 @@
+[
+  {
+    "invoice_id": "INV-1001",
+    "customer": "acme-labs",
+    "status": "paid",
+    "currency": "USD",
+    "line_items": [
+      {
+        "sku": "WIDGET-A",
+        "qty": 3,
+        "unit_price_cents": 1250
+      },
+      {
+        "sku": "WIDGET-B",
+        "qty": 1,
+        "unit_price_cents": 4999
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1002",
+    "customer": "nova-systems",
+    "status": "void",
+    "currency": "USD",
+    "line_items": [
+      {
+        "sku": "WIDGET-A",
+        "qty": 10,
+        "unit_price_cents": 1250
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1003",
+    "customer": "acme-labs",
+    "status": "paid",
+    "currency": "USD",
+    "line_items": [
+      {
+        "sku": "WIDGET-C",
+        "qty": 2,
+        "unit_price_cents": 2200
+      },
+      {
+        "sku": "WIDGET-A",
+        "qty": 4,
+        "unit_price_cents": 1250
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1004",
+    "customer": "orbit-co",
+    "status": "refunded",
+    "currency": "USD",
+    "line_items": [
+      {
+        "sku": "WIDGET-B",
+        "qty": 2,
+        "unit_price_cents": 4999
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1005",
+    "customer": "nova-systems",
+    "status": "paid",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "sku": "WIDGET-A",
+        "qty": 5,
+        "unit_price_cents": 1100
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1006",
+    "customer": "orbit-co",
+    "status": "paid",
+    "currency": "USD",
+    "line_items": [
+      {
+        "sku": "WIDGET-B",
+        "qty": 3,
+        "unit_price_cents": 4999
+      },
+      {
+        "sku": "WIDGET-C",
+        "qty": 1,
+        "unit_price_cents": 2200
+      }
+    ]
+  },
+  {
+    "invoice_id": "INV-1007",
+    "customer": "acme-labs",
+    "status": "draft",
+    "currency": "USD",
+    "line_items": [
+      {
+        "sku": "WIDGET-A",
+        "qty": 100,
+        "unit_price_cents": 1250
+      }
+    ]
+  }
+]
